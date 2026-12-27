@@ -1,0 +1,13 @@
+{
+  "name": "secret-squirrel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Coming soon website for Secret Squirrel in Harrodsburg, Kentucky",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
